@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,8 +11,9 @@
     <div class="d-flex justify-content-center align-items-center min-vh-100 px-4 px-sm-5">
         <div class="container-sm px-0">
             <div class="row justify-content-center">
-                <div class="col-12 col-md-8 col-lg-6 card p-4 p-sm-5 px-2 px-sm-4">
-                    <h1 class="text-center">Listify</h1>
+                <div class="col-12 col-md-8 col-lg-6 card p-4 p-sm-5 px-2 px-sm-4 position-relative">
+                    <button id="themeToggle" type="button" class="btn btn-secondary position-absolute top-0 end-0 m-3">Toggle Dark/Light</button>
+                    <h1 class="text-center m-">Listify</h1>
                     <div class="input-group mb-3">
                         <input id="taskInput" type="text" class="form-control" 
                         placeholder="Tas"
@@ -27,6 +28,7 @@
     </div>
     
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    </script>
     <script src="index.js"></script>
 </body>
 </html>

@@ -45,6 +45,15 @@ $(document).on("click", "#done", function() {
     $(this).closest(".card").remove();
 });
 
+$(function() {
+    $('#themeToggle').on('click', function() {
+        var html = document.documentElement;
+        var currentTheme = html.getAttribute('data-bs-theme');
+        var newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        html.setAttribute('data-bs-theme', newTheme);
+    });
+});
+
 
 
 
